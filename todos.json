@@ -1,0 +1,17 @@
+[
+  {
+    "id": 2,
+    "text": "Practice coding tasks",
+    "done": true
+  },
+  {
+    "id": 3,
+    "text": "Do laundry",
+    "done": false
+  },
+  {
+    "id": 4,
+    "text": "Eat Dinner",
+    "done": false
+  }
+]
